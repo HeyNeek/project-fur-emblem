@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8qhnuw1w4kgj"]
+
+[ext_resource type="Texture2D" uid="uid://bxgfyu7ux8x3e" path="res://assets/ui/mouseCursor.png" id="1_w7e3g"]
+
+[node name="Cursor" type="Node2D"]
+
+[node name="MouseSprite" type="Sprite2D" parent="."]
+scale = Vector2(0.106234, 0.109504)
+texture = ExtResource("1_w7e3g")

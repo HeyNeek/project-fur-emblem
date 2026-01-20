@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://btv07ur317tty"]
+
+[ext_resource type="Script" path="res://scripts/game.gd" id="1_n7y8f"]
+[ext_resource type="Texture2D" uid="uid://bwlti4t8ok37t" path="res://assets/AW2_P4_Badlands.png" id="1_vinbq"]
+[ext_resource type="PackedScene" uid="uid://b8qhnuw1w4kgj" path="res://scenes/cursor.tscn" id="3_0j6x2"]
+[ext_resource type="PackedScene" uid="uid://dew4frdvtlxy5" path="res://scenes/hand.tscn" id="4_4wnjg"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_n7y8f")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(573, 325)
+zoom = Vector2(1.7, 1.7)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(574, 322.5)
+scale = Vector2(1.78437, 1.53606)
+texture = ExtResource("1_vinbq")
+
+[node name="Hand" parent="." instance=ExtResource("4_4wnjg")]
+
+[node name="Cursor" parent="." instance=ExtResource("3_0j6x2")]

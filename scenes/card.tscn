@@ -1,0 +1,80 @@
+[gd_scene load_steps=6 format=3 uid="uid://tclsbt4s7b68"]
+
+[ext_resource type="FontFile" uid="uid://b0uoe5lju4w3x" path="res://assets/font/Ruritania.ttf" id="1_nkc6e"]
+[ext_resource type="Texture2D" uid="uid://blgwft2hlhh1h" path="res://assets/mice/micePlaceholder.png" id="2_sicwy"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_0iyfv"]
+font = ExtResource("1_nkc6e")
+font_size = 15
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_w2m1h"]
+font = ExtResource("1_nkc6e")
+font_size = 8
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_upk3b"]
+font = ExtResource("1_nkc6e")
+font_size = 21
+font_color = Color(0, 0, 0, 1)
+
+[node name="Card" type="Node2D"]
+
+[node name="CardShape" type="Polygon2D" parent="."]
+color = Color(0.804724, 0.303582, 0.181456, 1)
+polygon = PackedVector2Array(2, 1, 2, 167, 118, 167, 118, 2)
+
+[node name="UnitClassName" type="Label" parent="."]
+offset_left = 25.0
+offset_top = 95.0
+offset_right = 91.0
+offset_bottom = 116.0
+theme_override_font_sizes/font_size = 29
+text = "Infantry"
+label_settings = SubResource("LabelSettings_0iyfv")
+horizontal_alignment = 1
+
+[node name="HpStats" type="Label" parent="."]
+offset_left = 3.0
+offset_top = 157.0
+offset_right = 32.0
+offset_bottom = 167.0
+text = "hp : 50"
+label_settings = SubResource("LabelSettings_w2m1h")
+
+[node name="HpStats2" type="Label" parent="."]
+offset_left = 34.0
+offset_top = 157.0
+offset_right = 63.0
+offset_bottom = 167.0
+text = "atk: 25"
+label_settings = SubResource("LabelSettings_w2m1h")
+
+[node name="HpStats3" type="Label" parent="."]
+offset_left = 63.0
+offset_top = 157.0
+offset_right = 92.0
+offset_bottom = 167.0
+text = "spd: 4"
+label_settings = SubResource("LabelSettings_w2m1h")
+
+[node name="HpStats4" type="Label" parent="."]
+offset_left = 88.0
+offset_top = 157.0
+offset_right = 117.0
+offset_bottom = 167.0
+text = "range: 1"
+label_settings = SubResource("LabelSettings_w2m1h")
+
+[node name="CardArt" type="Sprite2D" parent="."]
+position = Vector2(60, 50)
+scale = Vector2(0.0226462, 0.021169)
+texture = ExtResource("2_sicwy")
+
+[node name="UnitCost" type="Label" parent="."]
+offset_left = 4.0
+offset_top = 2.0
+offset_right = 109.0
+offset_bottom = 25.0
+text = "3"
+label_settings = SubResource("LabelSettings_upk3b")
